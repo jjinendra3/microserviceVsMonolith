@@ -1,0 +1,19 @@
+{
+  "name": "load-tester-ts",
+  "version": "1.0.0",
+  "main": "dist/load-tester.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/load-tester.js",
+    "dev": "ts-node-dev --respawn --transpile-only load-tester.ts"
+  },
+  "dependencies": {
+    "node-fetch": "^3.3.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/node-fetch": "^2.6.4",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.5.0"
+  }
+}
